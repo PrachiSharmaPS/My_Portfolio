@@ -57,9 +57,7 @@ export default function Navbar() {
               <span className="relative grid place-items-center w-9 h-9 rounded-lg bg-gradient-to-br from-emerald-400 to-cyan-500 text-slate-950 font-black text-sm shadow-[0_0_20px_rgb(var(--p500)/0.45)] group-hover:rotate-12 transition-transform duration-300">
                 PS
               </span>
-              <span className="text-lg font-bold font-mono tracking-wider text-slate-200 group-hover:text-emerald-400 transition-colors">
-                // SDE
-              </span>
+            
             </a>
 
             <div className="hidden md:flex items-center gap-1 p-1 rounded-full bg-white/[0.03] border border-white/5">
